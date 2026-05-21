@@ -15,4 +15,6 @@ vim.pack.add({
 	{ src = "https://github.com/catppuccin/nvim", name = "catppuccin" },
 	{ src = "https://github.com/kdheepak/lazygit.nvim" },
 	{ src = "https://github.com/iamcco/markdown-preview.nvim" },
+	{ src = "https://github.com/lewis6991/async.nvim" },
+	{ src = "https://github.com/theprimeagen/refactoring.nvim" },
 }, { load = true, confirm = false })
