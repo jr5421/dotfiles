@@ -34,7 +34,6 @@ vim.g.clipboard = {
 -- (instead of interacting with the "+" and/or "*" registers explicitly):
 vim.opt.clipboard = "unnamedplus"
 
-require("refactoring").setup({...})
 -- file explorer
 require("oil").setup()
 -- statusline
