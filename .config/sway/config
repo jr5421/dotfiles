@@ -48,7 +48,7 @@ set $right l
 # Your preferred terminal emulator
 set $term alacritty
 # Default wallpaper (more resolutions are available in /usr/share/backgrounds/sway/)
-output * bg /usr/share/backgrounds/sway/Sway_Wallpaper_Blue_1920x1080.png fill
+# output * bg /usr/share/backgrounds/sway/Sway_Wallpaper_Blue_1920x1080.png fill
 
 ### Key bindings
 #
@@ -237,7 +237,9 @@ exec zsh ~/.config/sway/screensharing
 input type:keyboard {
     # Capslock key should work as escape key
     # See /usr/share/X11/xkb/rules/xorg.lst for options
-    xkb_layout   "de(nodeadkeys)"
+    xkb_options compose:ralt
+    # xkb_layout   "de(nodeadkeys)"
+    xkb_layout   "us"
 }
 workspace 1
 
