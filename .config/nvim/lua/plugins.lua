@@ -14,6 +14,8 @@ vim.pack.add({
 	{ src = "https://github.com/stevearc/conform.nvim" },
 	{ src = "https://github.com/catppuccin/nvim", name = "catppuccin" },
 	{ src = "https://github.com/e-ink-colorscheme/e-ink.nvim" },
+	{ src = "https://github.com/rktjmp/lush.nvim" },
+	{ src = "https://github.com/zenbones-theme/zenbones.nvim" },
 	{ src = "https://github.com/kdheepak/lazygit.nvim" },
 	{ src = "https://github.com/iamcco/markdown-preview.nvim" },
 	{ src = "https://github.com/lewis6991/async.nvim" },
