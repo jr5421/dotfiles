@@ -1,5 +1,5 @@
 general.import = [
-   "~/.config/alacritty/catppuccin-mocha-julian.toml"
+   "~/.config/alacritty/zenwritten.toml"
 ]
 
 [env]
