@@ -13,7 +13,7 @@ require("keymaps")
 require("lsp")
 require("options")
 
-vim.cmd.colorscheme("catppuccin-mocha")
+vim.cmd.colorscheme("e-ink")
 
 -- Use osc52 as clipboard provider
 local function paste()
