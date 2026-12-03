@@ -1,0 +1,28 @@
+/* zenbones (dark) palette. Names are kept from the former catppuccin file
+   so that style.css can use them unchanged. */
+@define-color rosewater #e8838f;
+@define-color flamingo #e8838f;
+@define-color pink #cf86c1;
+@define-color mauve #b279a7;
+@define-color red #de6e7c;
+@define-color maroon #de6e7c;
+@define-color peach #b77e64;
+@define-color yellow #d68c67;
+@define-color green #819b69;
+@define-color teal #66a5ad;
+@define-color sky #65b8c1;
+@define-color sapphire #61abda;
+@define-color blue #6099c0;
+@define-color lavender #6099c0;
+@define-color text #b4bdc3;
+@define-color subtext1 #a5adb2;
+@define-color subtext0 #979fa4;
+@define-color overlay2 #7f7873;
+@define-color overlay1 #6e6763;
+@define-color overlay0 #685f5a;
+@define-color surface2 #4a433f;
+@define-color surface1 #352f2d;
+@define-color surface0 #25211f;
+@define-color base #1c1917;
+@define-color mantle #171412;
+@define-color crust #110f0e;

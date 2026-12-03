@@ -1,4 +1,4 @@
-@import "mocha.css";
+@import "zenbones.css";
 
 * {
 	border: none;
@@ -38,15 +38,15 @@ window#waybar {
     border: 2px solid alpha(@crust, 0.3);
 }
 
-#idle_inhibitor{ 
-	background-color: @mauve;
-	color: @base;
+#idle_inhibitor{
+	background-color: @surface1;
+	color: @text;
 	padding: 1px 0px; 
 }
 
-#idle_inhibitor.activated{ 
-	background-color: @peach;
-	color: @base;
+#idle_inhibitor.activated{
+	background-color: @surface2;
+	color: @text;
 }
 
 /* sway/scratchpad */
@@ -208,7 +208,7 @@ window#waybar {
 	/*color: #1b1b1b;*/
 }
 
-#clock { 
-	background-color: @mauve;
-	color: @base;
+#clock {
+	background-color: @surface1;
+	color: @text;
 }
