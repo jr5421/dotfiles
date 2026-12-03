@@ -33,8 +33,12 @@ export ZSH="$HOME/.oh-my-zsh"
 # p>GggG
 ZSH_THEME="afowlerjulian"
 
+# Allow hex colors (prompt, highlighting) even without truecolor support
+# (nearcolor always approximates to 256 colors, so only load it when needed)
+[[ $COLORTERM == (truecolor|24bit) ]] || zmodload zsh/nearcolor
+
 # shellcheck disable=SC2034
-ZSH_AUTOSUGGEST_HIGHLIGHT_STYLE="fg=#928374"
+ZSH_AUTOSUGGEST_HIGHLIGHT_STYLE="fg=#6e6763"
 
 # fzf-tab
 autoload -U compinit; compinit
@@ -48,6 +52,58 @@ plugins=(colored-man-pages zsh-autosuggestions fast-syntax-highlighting tmux git
 # Automatically update without prompt
 DISABLE_UPDATE_PROMPT=true
 source "$ZSH"/oh-my-zsh.sh
+
+# Syntax highlighting: zenbones (dark), low contrast, no bold
+FAST_HIGHLIGHT_STYLES[default]="none"
+FAST_HIGHLIGHT_STYLES[unknown-token]="fg=#de6e7c"
+FAST_HIGHLIGHT_STYLES[commandseparator]="fg=#868c91"
+FAST_HIGHLIGHT_STYLES[redirection]="fg=#868c91"
+FAST_HIGHLIGHT_STYLES[comment]="fg=#6e6763"
+FAST_HIGHLIGHT_STYLES[reserved-word]="fg=#a1938c"
+FAST_HIGHLIGHT_STYLES[subcommand]="fg=#a1938c"
+FAST_HIGHLIGHT_STYLES[alias]="fg=#b4bdc3"
+FAST_HIGHLIGHT_STYLES[suffix-alias]="fg=#b4bdc3"
+FAST_HIGHLIGHT_STYLES[builtin]="fg=#b4bdc3"
+FAST_HIGHLIGHT_STYLES[function]="fg=#b4bdc3"
+FAST_HIGHLIGHT_STYLES[command]="fg=#b4bdc3"
+FAST_HIGHLIGHT_STYLES[precommand]="fg=#b4bdc3"
+FAST_HIGHLIGHT_STYLES[hashed-command]="fg=#b4bdc3"
+FAST_HIGHLIGHT_STYLES[single-sq-bracket]="fg=#b4bdc3"
+FAST_HIGHLIGHT_STYLES[double-sq-bracket]="fg=#b4bdc3"
+FAST_HIGHLIGHT_STYLES[double-paren]="fg=#a1938c"
+FAST_HIGHLIGHT_STYLES[path]="fg=#979fa4"
+FAST_HIGHLIGHT_STYLES[path-to-dir]="fg=#979fa4,underline"
+FAST_HIGHLIGHT_STYLES[globbing]="fg=#a1938c"
+FAST_HIGHLIGHT_STYLES[globbing-ext]="fg=#a1938c"
+FAST_HIGHLIGHT_STYLES[history-expansion]="fg=#a1938c"
+FAST_HIGHLIGHT_STYLES[paired-bracket]="bg=#3d4042"
+FAST_HIGHLIGHT_STYLES[bracket-level-1]="fg=#979fa4"
+FAST_HIGHLIGHT_STYLES[bracket-level-2]="fg=#868c91"
+FAST_HIGHLIGHT_STYLES[bracket-level-3]="fg=#6e6763"
+FAST_HIGHLIGHT_STYLES[single-hyphen-option]="fg=#8d9499"
+FAST_HIGHLIGHT_STYLES[double-hyphen-option]="fg=#8d9499"
+FAST_HIGHLIGHT_STYLES[back-quoted-argument]="none"
+FAST_HIGHLIGHT_STYLES[single-quoted-argument]="fg=#868c91"
+FAST_HIGHLIGHT_STYLES[double-quoted-argument]="fg=#868c91"
+FAST_HIGHLIGHT_STYLES[dollar-quoted-argument]="fg=#868c91"
+FAST_HIGHLIGHT_STYLES[back-dollar-quoted-argument]="fg=#8d9499"
+FAST_HIGHLIGHT_STYLES[back-or-dollar-double-quoted-argument]="fg=#8d9499"
+FAST_HIGHLIGHT_STYLES[variable]="fg=#979fa4"
+FAST_HIGHLIGHT_STYLES[assign]="none"
+FAST_HIGHLIGHT_STYLES[assign-array-bracket]="fg=#979fa4"
+FAST_HIGHLIGHT_STYLES[mathvar]="fg=#979fa4"
+FAST_HIGHLIGHT_STYLES[mathnum]="fg=#868c91"
+FAST_HIGHLIGHT_STYLES[matherr]="fg=#de6e7c"
+FAST_HIGHLIGHT_STYLES[here-string-tri]="fg=#a1938c"
+FAST_HIGHLIGHT_STYLES[here-string-text]="none"
+FAST_HIGHLIGHT_STYLES[here-string-var]="fg=#8d9499"
+FAST_HIGHLIGHT_STYLES[exec-descriptor]="fg=#a1938c"
+FAST_HIGHLIGHT_STYLES[fornum]="fg=#868c91"
+FAST_HIGHLIGHT_STYLES[foroper]="fg=#a1938c"
+FAST_HIGHLIGHT_STYLES[forsep]="fg=#a1938c"
+FAST_HIGHLIGHT_STYLES[case-input]="fg=#b4bdc3"
+FAST_HIGHLIGHT_STYLES[case-parentheses]="fg=#a1938c"
+FAST_HIGHLIGHT_STYLES[case-condition]="bg=#3d4042"
 
 
 # Setup VI mode
