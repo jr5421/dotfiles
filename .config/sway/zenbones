@@ -1,0 +1,28 @@
+# zenbones (dark) palette. Variable names are kept from the former catppuccin
+# include so that sway/config and waybar can use them unchanged.
+set $rosewater #e8838f
+set $flamingo #e8838f
+set $pink #cf86c1
+set $mauve #b279a7
+set $red #de6e7c
+set $maroon #de6e7c
+set $peach #b77e64
+set $yellow #d68c67
+set $green #819b69
+set $teal #66a5ad
+set $sky #65b8c1
+set $sapphire #61abda
+set $blue #6099c0
+set $lavender #6099c0
+set $text #b4bdc3
+set $subtext1 #a5adb2
+set $subtext0 #979fa4
+set $overlay2 #7f7873
+set $overlay1 #6e6763
+set $overlay0 #685f5a
+set $surface2 #4a433f
+set $surface1 #352f2d
+set $surface0 #25211f
+set $base #1c1917
+set $mantle #171412
+set $crust #110f0e
